@@ -1,0 +1,12 @@
+tunnel: my-tunnel
+credentials-file: /etc/cloudflared/dbedfe02-af0f-4a77-b928-1fc7b3fd27e0.json
+resolver: 1.1.1.1
+ingress:
+
+  - hostname: twobrothersstore.com
+    service: http://host.docker.internal:3100
+  - service: http_status:404
+
+
+# cloudflared tunnel run my-tunnel
+# ipconfig /flushdns -> run command if need flush

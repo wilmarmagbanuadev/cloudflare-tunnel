@@ -1,0 +1,11 @@
+
+services:
+  cloudflared:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: cloudflared
+    restart: always
+    volumes:
+      # Mount the local folder into the container
+      - ./cloudflared:/etc/cloudflared
